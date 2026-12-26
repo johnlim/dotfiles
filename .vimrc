@@ -20,7 +20,7 @@ filetype plugin indent on "required
 set t_Co=256
 syntax on
 set background=dark
-colorscheme distinguished
+silent! colorscheme distinguished
 
 "My key mappings
 "My defaults
