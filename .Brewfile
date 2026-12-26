@@ -37,5 +37,5 @@ cask "visual-studio-code"
 # Mind mapping and brainstorming tool
 cask "xmind"
 cask "docker-desktop"
-cask "google-chrome"
+#cask "google-chrome"
 cask "zoom"
